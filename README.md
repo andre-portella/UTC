@@ -57,16 +57,22 @@ Datasets supported:
 
 Place all datasets under the same folder (called `DATA`). The datasets and their respective splits can be downloaded from this [link](https://drive.google.com/file/d/1MDbcoMdApFPF4SNMyRc9v8Yp6VDW2_Ze/view?usp=drive_link).
 
-*More information about dataset preparation can be found in [DATASET.md](DATASET.md).*
+*More information about dataset preparation can be found in [DATASETS.md](DATASETS.md).*
 
 ---
 
 ## Setup and Execution
 
-### 1. Paths and Environment
+### 1. Environment and Paths
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
 Before running the experiments, ensure that you correctly configure the internal environment paths in the following files:
 
-1. **Variable Definition:** Change the `DATA` environment parameter within the shell script at: `APL/scripts/alvlm/main.sh`
+1. **Variable Definition:** Change the `DATA` environment parameter within the shell script at: `scripts/alvlm/main.sh`
 
 ### 2. Execution Pipeline
 Once the configurations are saved, execute the training script by providing the required arguments:
@@ -104,7 +110,7 @@ The project evaluates the impact of five different selection approaches applied 
 
 ## UMAP Representations
 
-The `umap_representations` directory contains low-dimensional UMAP projections for each dataset. These plots are used to analyze cluster compactness and evaluate pseudo-label assignments.
+The `umap_plots` directory contains low-dimensional UMAP projections for each dataset. These plots are used to analyze cluster compactness and evaluate pseudo-label assignments.
 
 
 ## Citation
@@ -128,6 +134,4 @@ publisher = {{IEEE}},
 
 ## License
 
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/80x15.png" /></a>
-<br />
-This work is under the <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
